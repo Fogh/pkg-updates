@@ -1,0 +1,39 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<title>PKGSmith 1.1.0 Release Notes</title>
+<style>body{font-family:-apple-system,BlinkMacSystemFont,system-ui,Segoe UI,Helvetica,Arial,sans-serif;margin:20px;line-height:1.4}h2,h3,h4{margin:16px 0 8px}ul{margin:8px 0 12px 22px}code{font-family:ui-monospace,SFMono-Regular,Menlo,Monaco,Consolas,monospace}img{display:block;max-width:100%;height:auto;margin:12px 0}</style>
+</head>
+<body>
+<h2>PKGSmith 1.1.0 Release Notes</h2>
+<h3>Added</h3>
+<ul>
+<li>Activate, check, validate, and deactivate a license from the CLI using the same Keychain storage as the app.</li>
+<li>Create, edit, inspect, and import projects and list signing identities from the CLI with an activated license. Validate projects, build, and verify signed installers for free.</li>
+<li>Import single-component flat PKGs and munkipkg plist/JSON projects into portable PKGSmith projects, with copied payloads/scripts and notes about settings that need review.</li>
+<li>Customize DMG Finder window size, icon size, and app/Applications positions with a draggable preview and numeric controls. Saved layouts apply to GUI and CLI builds.</li>
+<li>Choose a background in the DMG editor, match the window to the image, and open the built DMG in Finder. Background assets are saved alongside the project.</li>
+</ul>
+<h3>Fixed</h3>
+<ul>
+<li>Verify packages that contain no apps.</li>
+<li>Homebrew’s pkgsmith command now reports the app version and uses the app’s license activation, configuration, and offline lease.</li>
+<li>Preserve requested DMG icon positions after Finder reopens the window, and fail clearly when a selected background cannot be read or applied.</li>
+<li>Keep imports cancellable during expansion and large file copies, clean up partial projects, and preserve copied permissions and extended attributes.</li>
+<li>Preserve the grab offset when dragging DMG icons and allow direct numeric entry without disrupting partially typed values.</li>
+<li>Builds now fail if requested signing, notarization, stapling, or staple validation fails. A failed build leaves the previous release intact and saves a failed signing attempt’s unsigned PKG separately.</li>
+<li>Fixed potential installer build hangs, including stalls during Finder background setup for DMGs.</li>
+</ul>
+<h3>Changed</h3>
+<ul>
+<li>Redesigned the project workspace and DMG layout editor.</li>
+<li>Clarify product features and licensing across the website, prioritize downloads, improve navigation and mobile layouts, and show page content immediately without scroll animations.</li>
+</ul>
+<h3>Screenshots</h3>
+<p>Import existing PKGs and munkipkg projects into an editable project.</p>
+<p><img src="https://fogh.github.io/pkg-updates/sparkle/release-notes/1.1.0/Docs/FeaturePreviews/import-project.png" alt="Import project window"></p>
+<p>Drag DMG icons with alignment guides, use layout presets, or fine-tune positions with arrow keys. Choose a background image and match the window to it.</p>
+<p><img src="https://fogh.github.io/pkg-updates/sparkle/release-notes/1.1.0/Docs/FeaturePreviews/dmg-layout.png" alt="DMG editor with a Finder preview, snapping and layout presets"></p>
+</body>
+</html>
